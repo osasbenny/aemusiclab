@@ -147,19 +147,19 @@ export default function Home() {
               className="space-y-6"
             >
               <h2 className="text-4xl md:text-5xl font-bold">
-                Start Selling Your Beats Today
+                Find Your Perfect Beat Today
               </h2>
               <p className="text-lg text-muted-foreground">
-                Everything you need is right here, with tools and features tailored for both newcomers and chart-topping producers.
+                Everything you need to elevate your music, with premium beats and flexible licensing tailored for artists at every level.
               </p>
 
               <div className="space-y-3">
                 {[
-                  "Upload Unlimited Beats",
-                  "0% Commission on All Stores",
-                  "Custom Licenses & Contracts",
-                  "YouTube Content ID",
-                  "Co-Producer Splits",
+                  "Instant Downloads",
+                  "Professional Quality Beats",
+                  "Flexible Licensing Options",
+                  "Royalty-Free Tracks",
+                  "Collaboration Opportunities",
                   "And more..."
                 ].map((feature, index) => (
                   <div key={index} className="flex items-center gap-3">
@@ -174,16 +174,16 @@ export default function Home() {
               </div>
 
               <div className="flex gap-4 pt-4">
-                <a href="https://aemusiclab.com/submit.php" target="_blank" rel="noopener noreferrer">
+                <Link href="/beats">
                   <Button size="lg" className="bg-gradient-to-r from-purple-600 to-pink-600 hover:from-purple-700 hover:to-pink-700">
+                    Browse Beats
+                  </Button>
+                </Link>
+                <a href="https://aemusiclab.com/submit.php" target="_blank" rel="noopener noreferrer">
+                  <Button size="lg" variant="outline">
                     Collaborate
                   </Button>
                 </a>
-                <Link href="/about">
-                  <Button size="lg" variant="outline">
-                    Learn More
-                  </Button>
-                </Link>
               </div>
             </motion.div>
           </div>

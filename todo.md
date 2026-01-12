@@ -264,3 +264,12 @@
 - [x] Create Refund Policy page with refund terms and conditions
 - [x] Add legal page links to Footer
 - [x] Set up routing for all legal pages
+
+## Content Focus Change - Buyer-Centric
+- [x] Remove "Start Selling Your Beats Today" section from Home page
+- [x] Replace with buyer-focused content ("Find Your Perfect Beat Today")
+- [x] Update feature list to focus on artist benefits (not producer benefits)
+- [x] Remove mentions of "upload unlimited beats", "0% commission", "co-producer splits"
+- [x] Replace with artist benefits like "instant downloads", "flexible licensing", "professional quality"
+- [x] Update CTAs to prioritize Browse Beats over Collaborate
+- [x] Audit About page for any seller-focused messaging

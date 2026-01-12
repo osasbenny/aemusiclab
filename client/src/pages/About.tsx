@@ -29,7 +29,7 @@ export default function About() {
                 <div>
                   <h2 className="text-2xl font-bold text-foreground mb-3">Our Vision</h2>
                   <p className="text-muted-foreground leading-relaxed">
-                    AE Music Lab exists to bridge the gap between talented artists and high-quality production. We believe that every artist deserves access to professional beats and every producer deserves a platform to showcase their work. Our mission is to create a thriving ecosystem where creativity meets opportunity.
+                    AE Music Lab exists to empower artists with access to world-class beats and production. We believe that every artist deserves professional-grade instrumentals to bring their vision to life. Our mission is to provide a seamless platform where artists can discover, purchase, and collaborate on premium beats that elevate their music.
                   </p>
                 </div>
               </div>
@@ -79,7 +79,7 @@ export default function About() {
                 <div>
                   <h2 className="text-2xl font-bold text-foreground mb-3">Part of Armhen Entertainment</h2>
                   <p className="text-muted-foreground leading-relaxed">
-                    AE Music Lab is a proud division of Armhen Entertainment, a forward-thinking entertainment company committed to nurturing creative talent across multiple disciplines. Under the Armhen umbrella, we benefit from industry expertise, professional resources, and a network of creative professionals dedicated to elevating artists and producers to new heights.
+                    AE Music Lab is a proud division of Armhen Entertainment, a forward-thinking entertainment company committed to nurturing creative talent across multiple disciplines. Under the Armhen umbrella, we benefit from industry expertise, professional resources, and a network of creative professionals dedicated to elevating artists and their music to new heights.
                   </p>
                 </div>
               </div>
