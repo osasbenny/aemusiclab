@@ -11,6 +11,10 @@ import About from "./pages/About";
 import Contact from "./pages/Contact";
 import Admin from "./pages/Admin";
 import PurchaseSuccess from "./pages/PurchaseSuccess";
+import Terms from "./pages/Terms";
+import Privacy from "./pages/Privacy";
+import Licensing from "./pages/Licensing";
+import Refund from "./pages/Refund";
 
 function Router() {
   return (
@@ -22,6 +26,10 @@ function Router() {
       <Route path={"/contact"} component={Contact} />
       <Route path={"/admin"} component={Admin} />
       <Route path={"/purchase-success"} component={PurchaseSuccess} />
+      <Route path={"/terms"} component={Terms} />
+      <Route path={"/privacy"} component={Privacy} />
+      <Route path={"/licensing"} component={Licensing} />
+      <Route path={"/refund"} component={Refund} />
       <Route path={"/404"} component={NotFound} />
       <Route component={NotFound} />
     </Switch>

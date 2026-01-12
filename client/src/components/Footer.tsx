@@ -68,24 +68,32 @@ export function Footer() {
             <h3 className="font-semibold mb-4">Legal</h3>
             <ul className="space-y-2 text-sm">
               <li>
-                <a href="#" className="text-muted-foreground hover:text-primary transition-smooth">
-                  Terms of Service
-                </a>
+                <Link href="/terms">
+                  <a className="text-muted-foreground hover:text-primary transition-smooth">
+                    Terms of Service
+                  </a>
+                </Link>
               </li>
               <li>
-                <a href="#" className="text-muted-foreground hover:text-primary transition-smooth">
-                  Privacy Policy
-                </a>
+                <Link href="/privacy">
+                  <a className="text-muted-foreground hover:text-primary transition-smooth">
+                    Privacy Policy
+                  </a>
+                </Link>
               </li>
               <li>
-                <a href="#" className="text-muted-foreground hover:text-primary transition-smooth">
-                  Licensing Agreement
-                </a>
+                <Link href="/licensing">
+                  <a className="text-muted-foreground hover:text-primary transition-smooth">
+                    Licensing Agreement
+                  </a>
+                </Link>
               </li>
               <li>
-                <a href="#" className="text-muted-foreground hover:text-primary transition-smooth">
-                  Refund Policy
-                </a>
+                <Link href="/refund">
+                  <a className="text-muted-foreground hover:text-primary transition-smooth">
+                    Refund Policy
+                  </a>
+                </Link>
               </li>
             </ul>
           </div>

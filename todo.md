@@ -251,3 +251,16 @@
 - [x] Add success/error notifications for uploads
 - [x] Create PHP handler (collaborate-handler.php) with progress tracking
 - [x] Send confirmation email to artists after submission
+
+## Navigation Menu Reorganization
+- [x] Reorder navigation: Home, About Us, Beats Store, Collaborate, Contact Us
+- [x] Update Navigation component with new order
+- [x] Update mobile menu with new order
+
+## Legal Pages Creation
+- [x] Create Terms of Service page with comprehensive terms
+- [x] Create Privacy Policy page with data protection details
+- [x] Create Licensing Agreement page with beat usage rights
+- [x] Create Refund Policy page with refund terms and conditions
+- [x] Add legal page links to Footer
+- [x] Set up routing for all legal pages

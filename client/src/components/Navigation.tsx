@@ -28,15 +28,15 @@ export function Navigation() {
             <Link href="/">
               <a className="text-foreground hover:text-primary transition-smooth">Home</a>
             </Link>
-            <Link href="/beats">
-              <a className="text-foreground hover:text-primary transition-smooth">Beats</a>
-            </Link>
-            <a href="https://aemusiclab.com/submit.php" className="text-foreground hover:text-primary transition-smooth" target="_blank" rel="noopener noreferrer">Collaborate</a>
             <Link href="/about">
-              <a className="text-foreground hover:text-primary transition-smooth">About</a>
+              <a className="text-foreground hover:text-primary transition-smooth">About Us</a>
             </Link>
+            <Link href="/beats">
+              <a className="text-foreground hover:text-primary transition-smooth">Beats Store</a>
+            </Link>
+            <a href="https://aemusiclab.com/collaborate.php" className="text-foreground hover:text-primary transition-smooth" target="_blank" rel="noopener noreferrer">Collaborate</a>
             <Link href="/contact">
-              <a className="text-foreground hover:text-primary transition-smooth">Contact</a>
+              <a className="text-foreground hover:text-primary transition-smooth">Contact Us</a>
             </Link>
             {isAuthenticated && user?.role === "admin" && (
               <Link href="/admin">
@@ -66,16 +66,24 @@ export function Navigation() {
                 Home
               </a>
             </Link>
+            <Link href="/about">
+              <a
+                className="block text-foreground hover:text-primary transition-smooth"
+                onClick={() => setMobileMenuOpen(false)}
+              >
+                About Us
+              </a>
+            </Link>
             <Link href="/beats">
               <a
                 className="block text-foreground hover:text-primary transition-smooth"
                 onClick={() => setMobileMenuOpen(false)}
               >
-                Beats
+                Beats Store
               </a>
             </Link>
             <a
-              href="https://aemusiclab.com/submit.php"
+              href="https://aemusiclab.com/collaborate.php"
               className="block text-foreground hover:text-primary transition-smooth"
               onClick={() => setMobileMenuOpen(false)}
               target="_blank"
@@ -83,20 +91,12 @@ export function Navigation() {
             >
               Collaborate
             </a>
-            <Link href="/about">
-              <a
-                className="block text-foreground hover:text-primary transition-smooth"
-                onClick={() => setMobileMenuOpen(false)}
-              >
-                About
-              </a>
-            </Link>
             <Link href="/contact">
               <a
                 className="block text-foreground hover:text-primary transition-smooth"
                 onClick={() => setMobileMenuOpen(false)}
               >
-                Contact
+                Contact Us
               </a>
             </Link>
             {isAuthenticated && user?.role === "admin" && (
