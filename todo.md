@@ -273,3 +273,12 @@
 - [x] Replace with artist benefits like "instant downloads", "flexible licensing", "professional quality"
 - [x] Update CTAs to prioritize Browse Beats over Collaborate
 - [x] Audit About page for any seller-focused messaging
+
+## Critical Fixes - Core Functionality
+- [x] Fix 404 error on collaborate.php (file not deployed)
+- [x] Copy collaborate.php and collaborate-handler.php to deployment
+- [x] Add dummy beats to database (12 beats with full details)
+- [x] Add audio preview files for beats (using SoundHelix demo tracks)
+- [x] Implement preview modal that shows after 30-second playback
+- [x] Add "Upload Your Recording" and "Collaborate" options in preview modal
+- [ ] Test complete user flow: Browse → Preview → Upload/Collaborate

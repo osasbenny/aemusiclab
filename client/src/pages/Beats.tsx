@@ -8,12 +8,15 @@ import { Music, ShoppingCart, Play, Handshake } from "lucide-react";
 import { trpc } from "@/lib/trpc";
 import { useState } from "react";
 import { toast } from "sonner";
+import { PreviewModal } from "@/components/PreviewModal";
 
 export default function Beats() {
   const [genre, setGenre] = useState<string>("");
   const [mood, setMood] = useState<string>("");
   const [minBpm, setMinBpm] = useState<string>("");
   const [maxBpm, setMaxBpm] = useState<string>("");
+  const [previewModalOpen, setPreviewModalOpen] = useState(false);
+  const [selectedBeat, setSelectedBeat] = useState<{ id: number; title: string } | null>(null);
 
   const { data: beats, isLoading } = trpc.beats.filter.useQuery({
     genre: genre || undefined,
@@ -184,7 +187,8 @@ export default function Beats() {
                           if (this.currentTime >= 30) {
                             this.pause();
                             this.currentTime = 0;
-                            toast.info("Preview limited to 30 seconds. Purchase or collaborate to hear the full beat!");
+                            setSelectedBeat({ id: beat.id, title: beat.title });
+                            setPreviewModalOpen(true);
                           }
                         });
                       }}
@@ -259,6 +263,15 @@ export default function Beats() {
       </div>
 
       <Footer />
+      
+      {selectedBeat && (
+        <PreviewModal
+          isOpen={previewModalOpen}
+          onClose={() => setPreviewModalOpen(false)}
+          beatTitle={selectedBeat.title}
+          beatId={selectedBeat.id}
+        />
+      )}
     </div>
   );
 }
