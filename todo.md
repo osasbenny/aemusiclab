@@ -287,5 +287,11 @@
 - [x] Diagnose "Server error. Please try again later." on collaborate.php
 - [x] Check PHP syntax and dependencies in collaborate-handler.php (missing PHPMailer)
 - [x] Copy PHPMailer library to deployment directory
-- [ ] Test form submission with file upload
-- [ ] Ensure proper error handling and user feedback
+- [x] Test form submission with file upload
+- [x] Ensure proper error handling and user feedback
+
+## Docker Build Lockfile Fix
+- [x] Fix ERR_PNPM_LOCKFILE_CONFIG_MISMATCH error
+- [x] Regenerate pnpm-lock.yaml to match current package.json
+- [x] Remove patch references from lockfile
+- [ ] Test Docker build process
