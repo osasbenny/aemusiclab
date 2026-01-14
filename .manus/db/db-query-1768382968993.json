@@ -1,0 +1,9 @@
+{
+  "query": "\nINSERT INTO beats (id, title, genre, mood, bpm, price, description, audioFileKey, audioUrl, licenseType, isActive, createdAt, updatedAt)\nVALUES (\n  3,\n  'Order',\n  'Hip Hop',\n  'Dark',\n  138,\n  7500,\n  'Dark atmospheric hip hop beat with deep bass and haunting melodies. Perfect for storytelling and introspective tracks.',\n  'beats/ordermst2.mp3',\n  '/beats/ordermst2.mp3',\n  'Basic',\n  'true',\n  NOW(),\n  NOW()\n);\n",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 2vGFZBwbLc7QY4c.root --database hfkoQUYV9Ee3mq8knB7Kd9 --execute \nINSERT INTO beats (id, title, genre, mood, bpm, price, description, audioFileKey, audioUrl, licenseType, isActive, createdAt, updatedAt)\nVALUES (\n  3,\n  'Order',\n  'Hip Hop',\n  'Dark',\n  138,\n  7500,\n  'Dark atmospheric hip hop beat with deep bass and haunting melodies. Perfect for storytelling and introspective tracks.',\n  'beats/ordermst2.mp3',\n  '/beats/ordermst2.mp3',\n  'Basic',\n  'true',\n  NOW(),\n  NOW()\n);\n",
+  "rows": [],
+  "messages": [],
+  "stdout": "",
+  "stderr": "",
+  "execution_time_ms": 64
+}

@@ -295,3 +295,14 @@
 - [x] Regenerate pnpm-lock.yaml to match current package.json
 - [x] Remove patch references from lockfile
 - [ ] Test Docker build process
+
+## Real Beat Replacement
+- [x] Upload saysay.mp3 to S3 storage
+- [x] Upload rushmst2.mp3 to S3 storage
+- [x] Upload ordermst2.mp3 to S3 storage
+- [x] Update database with real beat files at $75 each
+- [x] Set beats as featured (display first on homepage and store)
+- [x] Test audio playback on homepage
+- [x] Test audio playback on beats store page
+- [x] Verify 30-second preview works with real beats
+- [x] Test preview modal with real beats

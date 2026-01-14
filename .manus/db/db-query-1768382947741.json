@@ -1,0 +1,28 @@
+{
+  "query": "SELECT id, title, genre, bpm, price, audioUrl, isActive FROM beats WHERE id IN (1, 2, 3, 4) ORDER BY id;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 2vGFZBwbLc7QY4c.root --database hfkoQUYV9Ee3mq8knB7Kd9 --execute SELECT id, title, genre, bpm, price, audioUrl, isActive FROM beats WHERE id IN (1, 2, 3, 4) ORDER BY id;",
+  "rows": [
+    {
+      "id": "1",
+      "title": "Say Say",
+      "genre": "Hip Hop",
+      "bpm": "140",
+      "price": "7500",
+      "audioUrl": "/beats/saysay.mp3",
+      "isActive": "true"
+    },
+    {
+      "id": "2",
+      "title": "Rush",
+      "genre": "Trap",
+      "bpm": "145",
+      "price": "7500",
+      "audioUrl": "/beats/rushmst2.mp3",
+      "isActive": "true"
+    }
+  ],
+  "messages": [],
+  "stdout": "id\ttitle\tgenre\tbpm\tprice\taudioUrl\tisActive\n1\tSay Say\tHip Hop\t140\t7500\t/beats/saysay.mp3\ttrue\n2\tRush\tTrap\t145\t7500\t/beats/rushmst2.mp3\ttrue\n",
+  "stderr": "",
+  "execution_time_ms": 77
+}

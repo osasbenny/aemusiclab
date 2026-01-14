@@ -99,7 +99,7 @@ var init_env = __esm({
 });
 
 // server/db.ts
-import { and, desc, eq, gte, lte } from "drizzle-orm";
+import { and, asc, desc, eq, gte, lte } from "drizzle-orm";
 import { drizzle } from "drizzle-orm/mysql2";
 async function getDb() {
   if (!_db && process.env.DATABASE_URL) {
@@ -179,7 +179,7 @@ async function createBeat(beat) {
 async function getAllBeats() {
   const db = await getDb();
   if (!db) return [];
-  return db.select().from(beats).where(eq(beats.isActive, "true")).orderBy(desc(beats.createdAt));
+  return db.select().from(beats).where(eq(beats.isActive, "true")).orderBy(asc(beats.id));
 }
 async function getBeatById(id) {
   const db = await getDb();
@@ -213,7 +213,7 @@ async function filterBeats(filters) {
   if (filters.maxBpm !== void 0) {
     conditions.push(lte(beats.bpm, filters.maxBpm));
   }
-  return db.select().from(beats).where(and(...conditions)).orderBy(desc(beats.createdAt));
+  return db.select().from(beats).where(and(...conditions)).orderBy(asc(beats.id));
 }
 async function createSubmission(submission) {
   const db = await getDb();

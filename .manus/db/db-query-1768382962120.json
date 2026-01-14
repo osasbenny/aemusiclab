@@ -1,0 +1,90 @@
+{
+  "query": "SELECT id, title, genre, bpm, price, isActive FROM beats ORDER BY id LIMIT 10;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 2vGFZBwbLc7QY4c.root --database hfkoQUYV9Ee3mq8knB7Kd9 --execute SELECT id, title, genre, bpm, price, isActive FROM beats ORDER BY id LIMIT 10;",
+  "rows": [
+    {
+      "id": "1",
+      "title": "Say Say",
+      "genre": "Hip Hop",
+      "bpm": "140",
+      "price": "7500",
+      "isActive": "true"
+    },
+    {
+      "id": "2",
+      "title": "Rush",
+      "genre": "Trap",
+      "bpm": "145",
+      "price": "7500",
+      "isActive": "true"
+    },
+    {
+      "id": "30001",
+      "title": "Midnight Vibes",
+      "genre": "Hip Hop",
+      "bpm": "85",
+      "price": "2999",
+      "isActive": "true"
+    },
+    {
+      "id": "30002",
+      "title": "Summer Bounce",
+      "genre": "Pop",
+      "bpm": "128",
+      "price": "3999",
+      "isActive": "true"
+    },
+    {
+      "id": "30003",
+      "title": "Trap Anthem",
+      "genre": "Trap",
+      "bpm": "140",
+      "price": "4999",
+      "isActive": "true"
+    },
+    {
+      "id": "30004",
+      "title": "Lo-Fi Dreams",
+      "genre": "Lo-Fi",
+      "bpm": "75",
+      "price": "1999",
+      "isActive": "true"
+    },
+    {
+      "id": "30005",
+      "title": "R&B Smooth",
+      "genre": "R&B",
+      "bpm": "90",
+      "price": "3499",
+      "isActive": "true"
+    },
+    {
+      "id": "30006",
+      "title": "Electronic Pulse",
+      "genre": "Electronic",
+      "bpm": "125",
+      "price": "2999",
+      "isActive": "true"
+    },
+    {
+      "id": "30007",
+      "title": "Drill Intensity",
+      "genre": "Drill",
+      "bpm": "145",
+      "price": "4499",
+      "isActive": "true"
+    },
+    {
+      "id": "30008",
+      "title": "Afrobeat Groove",
+      "genre": "Afrobeat",
+      "bpm": "110",
+      "price": "3999",
+      "isActive": "true"
+    }
+  ],
+  "messages": [],
+  "stdout": "id\ttitle\tgenre\tbpm\tprice\tisActive\n1\tSay Say\tHip Hop\t140\t7500\ttrue\n2\tRush\tTrap\t145\t7500\ttrue\n30001\tMidnight Vibes\tHip Hop\t85\t2999\ttrue\n30002\tSummer Bounce\tPop\t128\t3999\ttrue\n30003\tTrap Anthem\tTrap\t140\t4999\ttrue\n30004\tLo-Fi Dreams\tLo-Fi\t75\t1999\ttrue\n30005\tR&B Smooth\tR&B\t90\t3499\ttrue\n30006\tElectronic Pulse\tElectronic\t125\t2999\ttrue\n30007\tDrill Intensity\tDrill\t145\t4499\ttrue\n30008\tAfrobeat Groove\tAfrobeat\t110\t3999\ttrue\n",
+  "stderr": "",
+  "execution_time_ms": 50
+}

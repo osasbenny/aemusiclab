@@ -1,4 +1,4 @@
-import { and, desc, eq, gte, lte, or } from "drizzle-orm";
+import { and, asc, desc, eq, gte, lte, or } from "drizzle-orm";
 import { drizzle } from "drizzle-orm/mysql2";
 import { Beat, beats, InsertBeat, InsertPurchase, InsertSubmission, InsertUser, purchases, Submission, submissions, users } from "../drizzle/schema";
 import { ENV } from './_core/env';
@@ -103,7 +103,7 @@ export async function getAllBeats(): Promise<Beat[]> {
   const db = await getDb();
   if (!db) return [];
 
-  return db.select().from(beats).where(eq(beats.isActive, "true")).orderBy(desc(beats.createdAt));
+  return db.select().from(beats).where(eq(beats.isActive, "true")).orderBy(asc(beats.id));
 }
 
 export async function getBeatById(id: number): Promise<Beat | undefined> {
@@ -152,7 +152,7 @@ export async function filterBeats(filters: {
     conditions.push(lte(beats.bpm, filters.maxBpm));
   }
 
-  return db.select().from(beats).where(and(...conditions)).orderBy(desc(beats.createdAt));
+  return db.select().from(beats).where(and(...conditions)).orderBy(asc(beats.id));
 }
 
 // Submissions queries

@@ -1,0 +1,34 @@
+{
+  "query": "SELECT id, title, genre, bpm, price, audioUrl FROM beats ORDER BY id LIMIT 3;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 2vGFZBwbLc7QY4c.root --database hfkoQUYV9Ee3mq8knB7Kd9 --execute SELECT id, title, genre, bpm, price, audioUrl FROM beats ORDER BY id LIMIT 3;",
+  "rows": [
+    {
+      "id": "1",
+      "title": "Test Beat",
+      "genre": "Hip Hop",
+      "bpm": "120",
+      "price": "2999",
+      "audioUrl": "https://d2xsxph8kpxj0f.cloudfront.net/310519663173524917/hfkoQUYV9Ee3mq8knB7Kd9/beats/audio/hMWhbuTpufaaVJRw91Elg-test-beat.mp3"
+    },
+    {
+      "id": "2",
+      "title": "Test Beat",
+      "genre": "Hip Hop",
+      "bpm": "120",
+      "price": "2999",
+      "audioUrl": "https://d2xsxph8kpxj0f.cloudfront.net/310519663173524917/hfkoQUYV9Ee3mq8knB7Kd9/beats/audio/QT4xLoinBSGDHzAew6Fc1-test-beat.mp3"
+    },
+    {
+      "id": "30001",
+      "title": "Midnight Vibes",
+      "genre": "Hip Hop",
+      "bpm": "85",
+      "price": "2999",
+      "audioUrl": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3"
+    }
+  ],
+  "messages": [],
+  "stdout": "id\ttitle\tgenre\tbpm\tprice\taudioUrl\n1\tTest Beat\tHip Hop\t120\t2999\thttps://d2xsxph8kpxj0f.cloudfront.net/310519663173524917/hfkoQUYV9Ee3mq8knB7Kd9/beats/audio/hMWhbuTpufaaVJRw91Elg-test-beat.mp3\n2\tTest Beat\tHip Hop\t120\t2999\thttps://d2xsxph8kpxj0f.cloudfront.net/310519663173524917/hfkoQUYV9Ee3mq8knB7Kd9/beats/audio/QT4xLoinBSGDHzAew6Fc1-test-beat.mp3\n30001\tMidnight Vibes\tHip Hop\t85\t2999\thttps://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3\n",
+  "stderr": "",
+  "execution_time_ms": 198
+}
